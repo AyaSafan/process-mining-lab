@@ -1,0 +1,124 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pnml>
+  <net id="" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text></text>
+    </name>
+    <page id="n0">
+      <place id="source">
+        <name>
+          <text>source</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="sink">
+        <name>
+          <text>sink</text>
+        </name>
+      </place>
+      <place id="ent_Gateway_14pdi1i">
+        <name>
+          <text>ent_Gateway_14pdi1i</text>
+        </name>
+      </place>
+      <place id="ent_Gateway_0mp0d7p">
+        <name>
+          <text>ent_Gateway_0mp0d7p</text>
+        </name>
+      </place>
+      <place id="ent_Activity_01gobov">
+        <name>
+          <text>ent_Activity_01gobov</text>
+        </name>
+      </place>
+      <place id="exi_Gateway_17xslx6">
+        <name>
+          <text>exi_Gateway_17xslx6</text>
+        </name>
+      </place>
+      <place id="ent_Activity_18fz2oa">
+        <name>
+          <text>ent_Activity_18fz2oa</text>
+        </name>
+      </place>
+      <place id="exi_Gateway_0vobt3c">
+        <name>
+          <text>exi_Gateway_0vobt3c</text>
+        </name>
+      </place>
+      <transition id="Gateway_0mp0d7p">
+        <name>
+          <text>Gateway_0mp0d7p</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="942f6757-a980-4999-a649-80ed1833eae2"/>
+      </transition>
+      <transition id="Activity_06qjkpc">
+        <name>
+          <text>D</text>
+        </name>
+      </transition>
+      <transition id="Activity_00nwvc3">
+        <name>
+          <text>C</text>
+        </name>
+      </transition>
+      <transition id="Activity_1uqi1ao">
+        <name>
+          <text>B</text>
+        </name>
+      </transition>
+      <transition id="Activity_1qu0bgv">
+        <name>
+          <text>A</text>
+        </name>
+      </transition>
+      <transition id="Activity_02wasaj">
+        <name>
+          <text>H</text>
+        </name>
+      </transition>
+      <transition id="Activity_18fz2oa">
+        <name>
+          <text>G</text>
+        </name>
+      </transition>
+      <transition id="Activity_01gobov">
+        <name>
+          <text>F</text>
+        </name>
+      </transition>
+      <transition id="Activity_1j4bk0j">
+        <name>
+          <text>E</text>
+        </name>
+      </transition>
+      <arc id="1679964423680" source="Activity_18fz2oa" target="ent_Gateway_0mp0d7p"/>
+      <arc id="1679964426256" source="exi_Gateway_0vobt3c" target="Activity_1uqi1ao"/>
+      <arc id="1679964424240" source="Activity_1j4bk0j" target="ent_Activity_01gobov"/>
+      <arc id="1679964425808" source="Activity_06qjkpc" target="ent_Gateway_0mp0d7p"/>
+      <arc id="1679964426368" source="ent_Gateway_14pdi1i" target="Activity_02wasaj"/>
+      <arc id="1679964425360" source="Gateway_0mp0d7p" target="ent_Gateway_14pdi1i"/>
+      <arc id="1679964424352" source="Activity_01gobov" target="ent_Activity_18fz2oa"/>
+      <arc id="1679964044464" source="ent_Activity_01gobov" target="Activity_01gobov"/>
+      <arc id="1679964426480" source="exi_Gateway_17xslx6" target="Activity_1j4bk0j"/>
+      <arc id="1679964425472" source="Activity_02wasaj" target="sink"/>
+      <arc id="1679964426592" source="source" target="Activity_1qu0bgv"/>
+      <arc id="1679964425584" source="Activity_1uqi1ao" target="ent_Gateway_14pdi1i"/>
+      <arc id="1679964426144" source="exi_Gateway_0vobt3c" target="Activity_00nwvc3"/>
+      <arc id="1679964425136" source="Activity_00nwvc3" target="exi_Gateway_17xslx6"/>
+      <arc id="1679964038080" source="ent_Activity_18fz2oa" target="Activity_18fz2oa"/>
+      <arc id="1679964426704" source="exi_Gateway_17xslx6" target="Activity_06qjkpc"/>
+      <arc id="1679964039648" source="ent_Gateway_0mp0d7p" target="Gateway_0mp0d7p"/>
+      <arc id="1679964425696" source="Activity_1qu0bgv" target="exi_Gateway_0vobt3c"/>
+    </page>
+    <finalmarkings>
+      <marking>
+        <place idref="sink">
+          <text>1</text>
+        </place>
+      </marking>
+    </finalmarkings>
+  </net>
+</pnml>
